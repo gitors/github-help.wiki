@@ -1,1 +1,1 @@
-&copy;2017  powered by [老卫](https://waylau.com/)  tidy BY [Gitor](http://gitor.org)
+&copy;2017  powered by [老卫](https://waylau.com/)  tidy by [Gitor](http://gitor.org)
